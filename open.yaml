@@ -1,29 +1,40 @@
 proxies:
-  - name: "github-ermaozi-vless_110"
-    type: "vless"
-    server: "104.21.62.113"
-    port: 8443
-    uuid: "cbfdab46-e183-4cc3-bab9-df954c8c601e"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/vless-ws"
-
-  - name: "node_nodefree_me-vless_4_1"
-    type: "vless"
-    server: "66.33.22.221"
-    port: 15262
-    uuid: "9edfe008-51a5-48ee-ae99-945971227100"
+  - name: "github-freefq-vmess_5"
+    type: "vmess"
+    server: "www.darkroom.lol"
+    port: 8080
+    uuid: "22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0"
+    alterId: 0
+    cipher: "auto"
     tls: false
     network: "ws"
 
-  - name: "node_nodefree_me-vless_7_1"
+  - name: "github-mfuu-ss_9"
+    type: "ss"
+    server: "23.95.76.59"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+
+  - name: "github-ermaozi-vless_116"
     type: "vless"
-    server: "gesmankos.sadiepinki.com"
+    server: "vless3.gem-audio2.us.ci"
     port: 443
-    uuid: "c5694dc5-39fd-4a92-8430-3837baa522a3"
+    uuid: "f14f0e7d-bcb0-416b-855a-17344b0242b9"
     tls: true
-    network: "tcp"
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "anaer_github_io-vless_2_1"
+    type: "vless"
+    server: "104.26.14.111"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
 
   - name: "github-freefq-vmess_10"
     type: "vmess"
@@ -33,6 +44,16 @@ proxies:
     alterId: 0
     cipher: "auto"
     tls: false
+    network: "ws"
+
+  - name: "github-mfuu-vmess_28"
+    type: "vmess"
+    server: "cg1c14.waimaojd.com"
+    port: 443
+    uuid: "be8e3136-b874-4085-bd23-ec3699300490"
+    alterId: 0
+    cipher: "auto"
+    tls: true
     network: "ws"
 
   - name: "github-mfuu-vmess_3"
@@ -45,61 +66,7 @@ proxies:
     tls: true
     network: "ws"
 
-  - name: "github-mfuu-vmess_23"
-    type: "vmess"
-    server: "sy4.620720.xyz"
-    port: 443
-    uuid: "516d8a7a-3f0b-41d3-bad0-246116381516"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "ws"
-
-  - name: "github-ermaozi-vless_79"
-    type: "vless"
-    server: "uuafe56.cf.877774.xyz"
-    port: 443
-    uuid: "531d9e93-53be-4f05-a9c1-33490d4da2f3"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/images"
-
-  - name: "node_nodefree_me-vless_5_1"
-    type: "vless"
-    server: "172.67.130.159"
-    port: 2096
-    uuid: "550d6eb0-1775-44a4-a464-9176e3d74b50"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/0i027asku"
-
-  - name: "github-mfuu-ss_9"
-    type: "ss"
-    server: "23.95.76.59"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
-
-  - name: "node_nodefree_me-vless_21_1"
-    type: "vless"
-    server: "185.153.198.86"
-    port: 443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "github-mfuu-ss_119"
-    type: "ss"
-    server: "bbb.whtjdasha.com"
-    port: 13368
-    cipher: "chacha20-ietf-poly1305"
-    password: "da737830-48a9-4988-864b-baed644fa2e4"
-
-  - name: "xrayvip_com-vmess_40"
+  - name: "xrayvip_com-vmess_4"
     type: "vmess"
     server: "188.114.99.137"
     port: 443
@@ -109,71 +76,49 @@ proxies:
     tls: true
     network: "ws"
 
-  - name: "github-ermaozi-vless_132"
+  - name: "xrayvip_com-vmess_5"
+    type: "vmess"
+    server: "172.67.190.164"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "ws"
+
+  - name: "github-ermaozi-vless_147"
     type: "vless"
-    server: "SUR.Deev-Guard.ir"
-    port: 5444
-    uuid: "d1ec39e3-ad7b-4b65-9f65-813696f9a04e"
-    tls: false
+    server: "p11real1.greewebservices.ir"
+    port: 1020
+    uuid: "e83af0e0-2691-4e18-b7bb-7de96a90cdd1"
+    tls: true
     network: "tcp"
 
-  - name: "github-ermaozi-ss_155"
-    type: "ss"
-    server: "202.50.253.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-go4sharing-ss_2"
-    type: "ss"
-    server: "202.50.253.72"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "github-mfuu-vmess_20"
+    type: "vmess"
+    server: "cg1c07.waimaojd.com"
+    port: 443
+    uuid: "be8e3136-b874-4085-bd23-ec3699300490"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "ws"
 
   - name: "github-ermaozi-vless_164"
     type: "vless"
-    server: "m.polar-tram.online"
+    server: "138.16.185.27"
     port: 443
-    uuid: "c14b8693-79b6-561a-bea5-b831b4220080"
+    uuid: "Fluffy_VPN-31IiMnqX"
     tls: true
     network: "tcp"
 
-  - name: "github-go4sharing-ss_5"
-    type: "ss"
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-ermaozi-vless_154"
+  - name: "github-ermaozi-vless_155"
     type: "vless"
-    server: "130.94.95.126"
-    port: 443
-    uuid: "ed94398f-893f-40c6-b14c-bf02b5f6be16"
+    server: "217.60.57.76"
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
     tls: true
     network: "tcp"
-
-  - name: "github-mfuu-ss_128"
-    type: "ss"
-    server: "bbb.whtjdasha.com"
-    port: 59850
-    cipher: "chacha20-ietf-poly1305"
-    password: "da737830-48a9-4988-864b-baed644fa2e4"
-
-  - name: "github-go4sharing-ss_4"
-    type: "ss"
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "xrayvip_com-ss_17_1"
-    type: "ss"
-    server: "202.50.253.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
   - name: "node_nodefree_me-vless_14"
     type: "vless"
@@ -183,19 +128,43 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "node_nodefree_me-vless_3_1"
+  - name: "github-ermaozi-vless_144"
     type: "vless"
-    server: "152.114.195.163"
-    port: 8443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    server: "p1real4.greewebservices.ir"
+    port: 1260
+    uuid: "e83af0e0-2691-4e18-b7bb-7de96a90cdd1"
+    tls: true
+    network: "tcp"
+
+  - name: "github-ermaozi-vless_143"
+    type: "vless"
+    server: "p1real5.greewebservices.ir"
+    port: 1270
+    uuid: "e83af0e0-2691-4e18-b7bb-7de96a90cdd1"
+    tls: true
+    network: "tcp"
+
+  - name: "github-freefq-vmess_14"
+    type: "vmess"
+    server: "gov.uk"
+    port: 443
+    uuid: "77848824-93b7-4b89-ffd0-e91afff406ce"
+    alterId: 0
+    cipher: "auto"
     tls: true
     network: "ws"
-    ws-opts:
-      path: "/"
 
-  - name: "github-ermaozi-vless_138"
+  - name: "github-ermaozi-vless_173"
     type: "vless"
-    server: "woodgrain.filnex.baby"
+    server: "87.120.106.21"
+    port: 443
+    uuid: "7f0af1c8-49bf-4930-be35-1258c816ba5e"
+    tls: true
+    network: "tcp"
+
+  - name: "github-ermaozi-vless_82"
+    type: "vless"
+    server: "81.200.158.26"
     port: 443
     uuid: "749b1c56-e658-4bf5-94bd-5c3286a4aed1"
     tls: true
@@ -203,30 +172,22 @@ proxies:
     ws-opts:
       path: "/api/de2/stream"
 
-  - name: "github-ermaozi-vless_170"
+  - name: "github-ermaozi-vless_151"
     type: "vless"
-    server: "bookend.filnex.baby"
-    port: 443
-    uuid: "749b1c56-e658-4bf5-94bd-5c3286a4aed1"
+    server: "194.135.119.82"
+    port: 2053
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
     tls: true
     network: "ws"
     ws-opts:
-      path: "/api/de1/stream"
+      path: "/"
 
-  - name: "github-mfuu-ss_103"
-    type: "ss"
-    server: "bbb.whtjdasha.com"
-    port: 30169
-    cipher: "chacha20-ietf-poly1305"
-    password: "da737830-48a9-4988-864b-baed644fa2e4"
-
-  - name: "github-ermaozi-vless_156"
-    type: "vless"
-    server: "217.60.57.76"
-    port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    tls: true
-    network: "tcp"
+  - name: "github-ermaozi-trojan_156"
+    type: "trojan"
+    server: "sclass-c2.catcat321.com"
+    port: 20161
+    password: "7ad79fc1-d708-45cb-8bfc-a3cbe1400957"
+    sni: "sg.catxstar.com"
 
   - name: "anaer_github_io-vless_30"
     type: "vless"
@@ -238,130 +199,172 @@ proxies:
     ws-opts:
       path: "/danfeng"
 
-  - name: "github-learnhard-c-vmess_7"
-    type: "vmess"
-    server: "159.223.94.156"
-    port: 80
-    uuid: "533724ad-58ef-4147-88dc-9da523c15fc4"
-    alterId: 0
-    cipher: "auto"
-    tls: false
-    network: "ws"
+  - name: "github-go4sharing-ss_5"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "github-ermaozi-trojan_160"
-    type: "trojan"
-    server: "sclass-c2.catcat321.com"
-    port: 20034
-    password: "2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8"
-    sni: "hk.catxstar.com"
+  - name: "github-ermaozi-vless_178"
+    type: "vless"
+    server: "brooded-plod.sports-streams.org"
+    port: 443
+    uuid: "7f0af1c8-49bf-4930-be35-1258c816ba5e"
+    tls: true
+    network: "tcp"
+
+  - name: "github-ermaozi-vless_166"
+    type: "vless"
+    server: "data5.inboxlv.app"
+    port: 443
+    uuid: "e3b4183a-a631-4afa-ba34-e092ed662b6c"
+    tls: true
+    network: "tcp"
+
+  - name: "github-go4sharing-ss_6"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "xrayvip_com-ss_16_1"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "github-ermaozi-vless_146"
+    type: "vless"
+    server: "46.149.68.20"
+    port: 2101
+    uuid: "4e2534df-7edd-40a7-9da9-9e8eb80cd4e9"
+    tls: true
+    network: "tcp"
+
+  - name: "xrayvip_com-ss_1"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "xrayvip_com-ss_8_1"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
 
 proxy-groups:
   - name: Proxy
     type: select
     proxies:
-      - "github-ermaozi-vless_110"
-      - "node_nodefree_me-vless_4_1"
-      - "node_nodefree_me-vless_7_1"
-      - "github-freefq-vmess_10"
-      - "github-mfuu-vmess_3"
-      - "github-mfuu-vmess_23"
-      - "github-ermaozi-vless_79"
-      - "node_nodefree_me-vless_5_1"
+      - "github-freefq-vmess_5"
       - "github-mfuu-ss_9"
-      - "node_nodefree_me-vless_21_1"
-      - "github-mfuu-ss_119"
-      - "xrayvip_com-vmess_40"
-      - "github-ermaozi-vless_132"
-      - "github-ermaozi-ss_155"
-      - "github-go4sharing-ss_2"
+      - "github-ermaozi-vless_116"
+      - "anaer_github_io-vless_2_1"
+      - "github-freefq-vmess_10"
+      - "github-mfuu-vmess_28"
+      - "github-mfuu-vmess_3"
+      - "xrayvip_com-vmess_4"
+      - "xrayvip_com-vmess_5"
+      - "github-ermaozi-vless_147"
+      - "github-mfuu-vmess_20"
       - "github-ermaozi-vless_164"
-      - "github-go4sharing-ss_5"
-      - "github-ermaozi-vless_154"
-      - "github-mfuu-ss_128"
-      - "github-go4sharing-ss_4"
-      - "xrayvip_com-ss_17_1"
+      - "github-ermaozi-vless_155"
       - "node_nodefree_me-vless_14"
-      - "node_nodefree_me-vless_3_1"
-      - "github-ermaozi-vless_138"
-      - "github-ermaozi-vless_170"
-      - "github-mfuu-ss_103"
-      - "github-ermaozi-vless_156"
+      - "github-ermaozi-vless_144"
+      - "github-ermaozi-vless_143"
+      - "github-freefq-vmess_14"
+      - "github-ermaozi-vless_173"
+      - "github-ermaozi-vless_82"
+      - "github-ermaozi-vless_151"
+      - "github-ermaozi-trojan_156"
       - "anaer_github_io-vless_30"
-      - "github-learnhard-c-vmess_7"
-      - "github-ermaozi-trojan_160"
+      - "github-go4sharing-ss_5"
+      - "github-ermaozi-vless_178"
+      - "github-ermaozi-vless_166"
+      - "github-go4sharing-ss_6"
+      - "xrayvip_com-ss_16_1"
+      - "github-ermaozi-vless_146"
+      - "xrayvip_com-ss_1"
+      - "xrayvip_com-ss_8_1"
 
   - name: Auto
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 600
     proxies:
-      - "github-ermaozi-vless_110"
-      - "node_nodefree_me-vless_4_1"
-      - "node_nodefree_me-vless_7_1"
-      - "github-freefq-vmess_10"
-      - "github-mfuu-vmess_3"
-      - "github-mfuu-vmess_23"
-      - "github-ermaozi-vless_79"
-      - "node_nodefree_me-vless_5_1"
+      - "github-freefq-vmess_5"
       - "github-mfuu-ss_9"
-      - "node_nodefree_me-vless_21_1"
-      - "github-mfuu-ss_119"
-      - "xrayvip_com-vmess_40"
-      - "github-ermaozi-vless_132"
-      - "github-ermaozi-ss_155"
-      - "github-go4sharing-ss_2"
+      - "github-ermaozi-vless_116"
+      - "anaer_github_io-vless_2_1"
+      - "github-freefq-vmess_10"
+      - "github-mfuu-vmess_28"
+      - "github-mfuu-vmess_3"
+      - "xrayvip_com-vmess_4"
+      - "xrayvip_com-vmess_5"
+      - "github-ermaozi-vless_147"
+      - "github-mfuu-vmess_20"
       - "github-ermaozi-vless_164"
-      - "github-go4sharing-ss_5"
-      - "github-ermaozi-vless_154"
-      - "github-mfuu-ss_128"
-      - "github-go4sharing-ss_4"
-      - "xrayvip_com-ss_17_1"
+      - "github-ermaozi-vless_155"
       - "node_nodefree_me-vless_14"
-      - "node_nodefree_me-vless_3_1"
-      - "github-ermaozi-vless_138"
-      - "github-ermaozi-vless_170"
-      - "github-mfuu-ss_103"
-      - "github-ermaozi-vless_156"
+      - "github-ermaozi-vless_144"
+      - "github-ermaozi-vless_143"
+      - "github-freefq-vmess_14"
+      - "github-ermaozi-vless_173"
+      - "github-ermaozi-vless_82"
+      - "github-ermaozi-vless_151"
+      - "github-ermaozi-trojan_156"
       - "anaer_github_io-vless_30"
-      - "github-learnhard-c-vmess_7"
-      - "github-ermaozi-trojan_160"
+      - "github-go4sharing-ss_5"
+      - "github-ermaozi-vless_178"
+      - "github-ermaozi-vless_166"
+      - "github-go4sharing-ss_6"
+      - "xrayvip_com-ss_16_1"
+      - "github-ermaozi-vless_146"
+      - "xrayvip_com-ss_1"
+      - "xrayvip_com-ss_8_1"
 
   - name: Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 600
     proxies:
-      - "github-ermaozi-vless_110"
-      - "node_nodefree_me-vless_4_1"
-      - "node_nodefree_me-vless_7_1"
-      - "github-freefq-vmess_10"
-      - "github-mfuu-vmess_3"
-      - "github-mfuu-vmess_23"
-      - "github-ermaozi-vless_79"
-      - "node_nodefree_me-vless_5_1"
+      - "github-freefq-vmess_5"
       - "github-mfuu-ss_9"
-      - "node_nodefree_me-vless_21_1"
-      - "github-mfuu-ss_119"
-      - "xrayvip_com-vmess_40"
-      - "github-ermaozi-vless_132"
-      - "github-ermaozi-ss_155"
-      - "github-go4sharing-ss_2"
+      - "github-ermaozi-vless_116"
+      - "anaer_github_io-vless_2_1"
+      - "github-freefq-vmess_10"
+      - "github-mfuu-vmess_28"
+      - "github-mfuu-vmess_3"
+      - "xrayvip_com-vmess_4"
+      - "xrayvip_com-vmess_5"
+      - "github-ermaozi-vless_147"
+      - "github-mfuu-vmess_20"
       - "github-ermaozi-vless_164"
-      - "github-go4sharing-ss_5"
-      - "github-ermaozi-vless_154"
-      - "github-mfuu-ss_128"
-      - "github-go4sharing-ss_4"
-      - "xrayvip_com-ss_17_1"
+      - "github-ermaozi-vless_155"
       - "node_nodefree_me-vless_14"
-      - "node_nodefree_me-vless_3_1"
-      - "github-ermaozi-vless_138"
-      - "github-ermaozi-vless_170"
-      - "github-mfuu-ss_103"
-      - "github-ermaozi-vless_156"
+      - "github-ermaozi-vless_144"
+      - "github-ermaozi-vless_143"
+      - "github-freefq-vmess_14"
+      - "github-ermaozi-vless_173"
+      - "github-ermaozi-vless_82"
+      - "github-ermaozi-vless_151"
+      - "github-ermaozi-trojan_156"
       - "anaer_github_io-vless_30"
-      - "github-learnhard-c-vmess_7"
-      - "github-ermaozi-trojan_160"
+      - "github-go4sharing-ss_5"
+      - "github-ermaozi-vless_178"
+      - "github-ermaozi-vless_166"
+      - "github-go4sharing-ss_6"
+      - "xrayvip_com-ss_16_1"
+      - "github-ermaozi-vless_146"
+      - "xrayvip_com-ss_1"
+      - "xrayvip_com-ss_8_1"
 
 rules:
   - GEOIP,CN,DIRECT

@@ -1268,63 +1268,6 @@ proxies:
     tls: true
     network: "ws"
 
-  - name: "jsdelivr-chengaopa-vless_48"
-    type: "vless"
-    server: "84.235.244.108"
-    port: 22573
-    uuid: "39947382-3212-41c9-bc3a-589574ac8b23"
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_49"
-    type: "vless"
-    server: "www.gov.se"
-    port: 8080
-    uuid: "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf"
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_50"
-    type: "vless"
-    server: "185.155.235.58"
-    port: 443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_51"
-    type: "vless"
-    server: "162.159.158.225"
-    port: 2083
-    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome"
-
-  - name: "jsdelivr-chengaopa-vless_54"
-    type: "vless"
-    server: "ov-france1.09vpn.com"
-    port: 80
-    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-
-  - name: "jsdelivr-chengaopa-trojan_70"
-    type: "trojan"
-    server: "f01.fzvip1.com"
-    port: 27160
-    password: "13ad57a3-0db2-417d-9da3-85c6842c2534"
-    sni: "www.biliimg.com"
-
   - name: "gitio-vmess_1"
     type: "vmess"
     server: "127.0.0.53"
@@ -2055,37 +1998,6 @@ proxies:
     password: "38208e6f-9957-403d-a363-ab64e9664262"
     sni: "www.biliimg.com"
 
-  - name: "jsdelivr-chengaopa-ss_183"
-    type: "ss"
-    server: "8.209.253.213"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-
-  - name: "jsdelivr-chengaopa-ss_203"
-    type: "ss"
-    server: "82.38.31.194"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "jsdelivr-chengaopa-ss_209"
-    type: "ss"
-    server: "149.40.57.134"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "jsdelivr-chengaopa-vmess_257"
-    type: "vmess"
-    server: "47.86.90.31"
-    port: 443
-    uuid: "234a8041-2b4d-44a3-a8d8-523cbfd58dc4"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "ws"
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -2236,12 +2148,6 @@ proxy-groups:
       - "xrayvip.com-vmess_44"
       - "xrayvip.com-vmess_45"
       - "xrayvip.com-vmess_46"
-      - "jsdelivr-chengaopa-vless_48"
-      - "jsdelivr-chengaopa-vless_49"
-      - "jsdelivr-chengaopa-vless_50"
-      - "jsdelivr-chengaopa-vless_51"
-      - "jsdelivr-chengaopa-vless_54"
-      - "jsdelivr-chengaopa-trojan_70"
       - "gitio-vmess_1"
       - "gitio-vmess_2"
       - "gitio-vmess_3"
@@ -2342,10 +2248,6 @@ proxy-groups:
       - "gitio-trojan_240"
       - "gitio-trojan_247"
       - "gitio-trojan_278"
-      - "jsdelivr-chengaopa-ss_183"
-      - "jsdelivr-chengaopa-ss_203"
-      - "jsdelivr-chengaopa-ss_209"
-      - "jsdelivr-chengaopa-vmess_257"
 
   - name: Auto
     type: url-test
@@ -2498,12 +2400,6 @@ proxy-groups:
       - "xrayvip.com-vmess_44"
       - "xrayvip.com-vmess_45"
       - "xrayvip.com-vmess_46"
-      - "jsdelivr-chengaopa-vless_48"
-      - "jsdelivr-chengaopa-vless_49"
-      - "jsdelivr-chengaopa-vless_50"
-      - "jsdelivr-chengaopa-vless_51"
-      - "jsdelivr-chengaopa-vless_54"
-      - "jsdelivr-chengaopa-trojan_70"
       - "gitio-vmess_1"
       - "gitio-vmess_2"
       - "gitio-vmess_3"
@@ -2604,10 +2500,6 @@ proxy-groups:
       - "gitio-trojan_240"
       - "gitio-trojan_247"
       - "gitio-trojan_278"
-      - "jsdelivr-chengaopa-ss_183"
-      - "jsdelivr-chengaopa-ss_203"
-      - "jsdelivr-chengaopa-ss_209"
-      - "jsdelivr-chengaopa-vmess_257"
 
   - name: Fallback
     type: fallback
@@ -2760,12 +2652,6 @@ proxy-groups:
       - "xrayvip.com-vmess_44"
       - "xrayvip.com-vmess_45"
       - "xrayvip.com-vmess_46"
-      - "jsdelivr-chengaopa-vless_48"
-      - "jsdelivr-chengaopa-vless_49"
-      - "jsdelivr-chengaopa-vless_50"
-      - "jsdelivr-chengaopa-vless_51"
-      - "jsdelivr-chengaopa-vless_54"
-      - "jsdelivr-chengaopa-trojan_70"
       - "gitio-vmess_1"
       - "gitio-vmess_2"
       - "gitio-vmess_3"
@@ -2866,10 +2752,6 @@ proxy-groups:
       - "gitio-trojan_240"
       - "gitio-trojan_247"
       - "gitio-trojan_278"
-      - "jsdelivr-chengaopa-ss_183"
-      - "jsdelivr-chengaopa-ss_203"
-      - "jsdelivr-chengaopa-ss_209"
-      - "jsdelivr-chengaopa-vmess_257"
 
 rules:
   - GEOIP,CN,DIRECT

@@ -1291,19 +1291,36 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "github-peasoft-trojan_16"
+  - name: "github-peasoft-trojan_2"
+    type: "trojan"
+    server: "104.18.35.86"
+    port: 2096
+    password: "'123456'"
+    sni: "321dfbc6.uir-9i6.pages.dev"
+
+  - name: "github-peasoft-trojan_4"
     type: "trojan"
     server: "f01.fzvip1.com"
-    port: 27240
-    password: "13ad57a3-0db2-417d-9da3-85c6842c2534"
+    port: 27120
+    password: "90872b72-de10-4bd8-8a24-d7e69ed4c073"
     sni: "www.biliimg.com"
 
-  - name: "github-peasoft-trojan_17"
+  - name: "github-peasoft-trojan_6"
     type: "trojan"
-    server: "zhilegelian444.bpca2026.top"
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "zhilegelian444.bpca2026.top"
+    server: "f01.fzvip1.com"
+    port: 27190
+    password: "90872b72-de10-4bd8-8a24-d7e69ed4c073"
+    sni: "www.biliimg.com"
+
+  - name: "github-peasoft-vmess_11"
+    type: "vmess"
+    server: "92.113.194.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
 
   - name: "github-learnhard-c-vmess_5"
     type: "vmess"
@@ -1557,178 +1574,6 @@ proxies:
     cipher: "auto"
     tls: true
     network: "ws"
-
-  - name: "jsdelivr-chengaopa-hysteria2_1"
-    type: "hysteria2"
-    server: "93.119.195.207"
-    port: 443
-    password: "0d4fee0a-feb3-47c9-96d8-b44cd0d0969d"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_2"
-    type: "hysteria2"
-    server: "188.225.83.219"
-    port: 443
-    password: "0xJ5rAQVkpnQxcwec26DWh"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_3"
-    type: "hysteria2"
-    server: "81.177.219.9"
-    port: 443
-    password: "95317ccf-0184-0001-a6c9-2157338f3f94"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_6"
-    type: "hysteria2"
-    server: "135.149.36.252"
-    port: 3488
-    password: "ae0bdd0d-4269-40df-a263-d3bbebb21ab0"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_17"
-    type: "hysteria2"
-    server: "128.254.186.222"
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_18"
-    type: "hysteria2"
-    server: "72.5.43.195"
-    port: 443
-    password: "9f1c560b-441f-40a4-a5fd-14b81b53838e"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_21"
-    type: "hysteria2"
-    server: "179.61.132.96"
-    port: 8443
-    password: "KevinZakarian"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_23"
-    type: "hysteria2"
-    server: "179.61.138.145"
-    port: 36264
-    password: "VPNJEY"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_31"
-    type: "hysteria2"
-    server: "159.13.55.48"
-    port: 20000
-    password: "b42d90fa667942aebc734d60"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-hysteria2_37"
-    type: "hysteria2"
-    server: "vip.black-tuunel.shop"
-    port: 443
-    password: "ibR6Hl6XRWQD2UUytaY5jzGZg6A_mYHA"
-    alpn:
-      - "h3"
-    udp: true
-
-  - name: "jsdelivr-chengaopa-vless_53"
-    type: "vless"
-    server: "43.159.4.43"
-    port: 443
-    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_58"
-    type: "vless"
-    server: "node-uk.connectsuite.org"
-    port: 8443
-    uuid: "c08f0056-7a6d-4931-813b-aaa3cdd00aed"
-    tls: true
-    network: "tcp"
-
-  - name: "jsdelivr-chengaopa-trojan_78"
-    type: "trojan"
-    server: "104.18.35.86"
-    port: 2096
-    password: "'123456'"
-    sni: "321dfbc6.uir-9i6.pages.dev"
-
-  - name: "jsdelivr-chengaopa-vless_88"
-    type: "vless"
-    server: "8.217.123.91"
-    port: 443
-    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_89"
-    type: "vless"
-    server: "218.158.12.192"
-    port: 12229
-    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_90"
-    type: "vless"
-    server: "185.19.33.54"
-    port: 54000
-    uuid: "88888888-8888-8888-8888-888888888888"
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_91"
-    type: "vless"
-    server: "185.19.33.237"
-    port: 54000
-    uuid: "88888888-8888-8888-8888-888888888888"
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-vless_92"
-    type: "vless"
-    server: "104.16.249.246"
-    port: 443
-    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "jsdelivr-chengaopa-trojan_93"
-    type: "trojan"
-    server: "nl42.x8lab.org"
-    port: 9443
-    password: "rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n"
-    sni: "patch.8ipgames.net"
 
   - name: "gitio-vmess_1"
     type: "vmess"
@@ -2418,12 +2263,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Xsy8Ox4yOV3xLlpxtjzs3X"
 
-  - name: "gitio-trojan_273"
+  - name: "gitio-trojan_259"
     type: "trojan"
     server: "f01.fzvip1.com"
-    port: 27120
-    password: "90872b72-de10-4bd8-8a24-d7e69ed4c073"
+    port: 27240
+    password: "13ad57a3-0db2-417d-9da3-85c6842c2534"
     sni: "www.biliimg.com"
+
+  - name: "gitio-trojan_264"
+    type: "trojan"
+    server: "zhilegelian444.bpca2026.top"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    sni: "zhilegelian444.bpca2026.top"
 
   - name: "gitio-vmess_274"
     type: "vmess"
@@ -2454,13 +2306,6 @@ proxies:
     cipher: "auto"
     tls: true
     network: "tcp"
-
-  - name: "gitio-trojan_281"
-    type: "trojan"
-    server: "f01.fzvip1.com"
-    port: 27190
-    password: "90872b72-de10-4bd8-8a24-d7e69ed4c073"
-    sni: "www.biliimg.com"
 
   - name: "gitio-trojan_295"
     type: "trojan"
@@ -2666,41 +2511,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "jsdelivr-chengaopa-ss_199"
-    type: "ss"
-    server: "8.216.17.189"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-
-  - name: "jsdelivr-chengaopa-ss_217"
-    type: "ss"
-    server: "82.38.31.198"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "jsdelivr-chengaopa-ss_218"
-    type: "ss"
-    server: "82.38.31.186"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "jsdelivr-chengaopa-ss_219"
-    type: "ss"
-    server: "82.38.31.220"
-    port: 8080
-    cipher: "chacha20-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-
-  - name: "jsdelivr-chengaopa-trojan_240"
-    type: "trojan"
-    server: "104.18.35.86"
-    port: 2096
-    password: "123456"
-    sni: "321dfbc6.uir-9i6.pages.dev"
-
 proxy-groups:
   - name: Proxy
     type: select
@@ -2853,8 +2663,10 @@ proxy-groups:
       - "anaer.github.io-vless_4"
       - "anaer.github.io-vless_5"
       - "anaer.github.io-vless_6"
-      - "github-peasoft-trojan_16"
-      - "github-peasoft-trojan_17"
+      - "github-peasoft-trojan_2"
+      - "github-peasoft-trojan_4"
+      - "github-peasoft-trojan_6"
+      - "github-peasoft-vmess_11"
       - "github-learnhard-c-vmess_5"
       - "github-learnhard-c-vmess_6"
       - "github-learnhard-c-vmess_7"
@@ -2886,25 +2698,6 @@ proxy-groups:
       - "xrayvip.com-vmess_38"
       - "xrayvip.com-vmess_44"
       - "xrayvip.com-vmess_45"
-      - "jsdelivr-chengaopa-hysteria2_1"
-      - "jsdelivr-chengaopa-hysteria2_2"
-      - "jsdelivr-chengaopa-hysteria2_3"
-      - "jsdelivr-chengaopa-hysteria2_6"
-      - "jsdelivr-chengaopa-hysteria2_17"
-      - "jsdelivr-chengaopa-hysteria2_18"
-      - "jsdelivr-chengaopa-hysteria2_21"
-      - "jsdelivr-chengaopa-hysteria2_23"
-      - "jsdelivr-chengaopa-hysteria2_31"
-      - "jsdelivr-chengaopa-hysteria2_37"
-      - "jsdelivr-chengaopa-vless_53"
-      - "jsdelivr-chengaopa-vless_58"
-      - "jsdelivr-chengaopa-trojan_78"
-      - "jsdelivr-chengaopa-vless_88"
-      - "jsdelivr-chengaopa-vless_89"
-      - "jsdelivr-chengaopa-vless_90"
-      - "jsdelivr-chengaopa-vless_91"
-      - "jsdelivr-chengaopa-vless_92"
-      - "jsdelivr-chengaopa-trojan_93"
       - "gitio-vmess_1"
       - "gitio-vmess_2"
       - "gitio-vmess_3"
@@ -2999,11 +2792,11 @@ proxy-groups:
       - "gitio-ss_240"
       - "gitio-ss_241"
       - "gitio-ss_242"
-      - "gitio-trojan_273"
+      - "gitio-trojan_259"
+      - "gitio-trojan_264"
       - "gitio-vmess_274"
       - "gitio-vmess_275"
       - "gitio-vmess_277"
-      - "gitio-trojan_281"
       - "gitio-trojan_295"
       - "gitio-ss_298"
       - "gitio-vmess_301"
@@ -3028,11 +2821,6 @@ proxy-groups:
       - "gitio-ss_343"
       - "gitio-ss_345"
       - "gitio-ss_353"
-      - "jsdelivr-chengaopa-ss_199"
-      - "jsdelivr-chengaopa-ss_217"
-      - "jsdelivr-chengaopa-ss_218"
-      - "jsdelivr-chengaopa-ss_219"
-      - "jsdelivr-chengaopa-trojan_240"
 
   - name: Auto
     type: url-test
@@ -3187,8 +2975,10 @@ proxy-groups:
       - "anaer.github.io-vless_4"
       - "anaer.github.io-vless_5"
       - "anaer.github.io-vless_6"
-      - "github-peasoft-trojan_16"
-      - "github-peasoft-trojan_17"
+      - "github-peasoft-trojan_2"
+      - "github-peasoft-trojan_4"
+      - "github-peasoft-trojan_6"
+      - "github-peasoft-vmess_11"
       - "github-learnhard-c-vmess_5"
       - "github-learnhard-c-vmess_6"
       - "github-learnhard-c-vmess_7"
@@ -3220,25 +3010,6 @@ proxy-groups:
       - "xrayvip.com-vmess_38"
       - "xrayvip.com-vmess_44"
       - "xrayvip.com-vmess_45"
-      - "jsdelivr-chengaopa-hysteria2_1"
-      - "jsdelivr-chengaopa-hysteria2_2"
-      - "jsdelivr-chengaopa-hysteria2_3"
-      - "jsdelivr-chengaopa-hysteria2_6"
-      - "jsdelivr-chengaopa-hysteria2_17"
-      - "jsdelivr-chengaopa-hysteria2_18"
-      - "jsdelivr-chengaopa-hysteria2_21"
-      - "jsdelivr-chengaopa-hysteria2_23"
-      - "jsdelivr-chengaopa-hysteria2_31"
-      - "jsdelivr-chengaopa-hysteria2_37"
-      - "jsdelivr-chengaopa-vless_53"
-      - "jsdelivr-chengaopa-vless_58"
-      - "jsdelivr-chengaopa-trojan_78"
-      - "jsdelivr-chengaopa-vless_88"
-      - "jsdelivr-chengaopa-vless_89"
-      - "jsdelivr-chengaopa-vless_90"
-      - "jsdelivr-chengaopa-vless_91"
-      - "jsdelivr-chengaopa-vless_92"
-      - "jsdelivr-chengaopa-trojan_93"
       - "gitio-vmess_1"
       - "gitio-vmess_2"
       - "gitio-vmess_3"
@@ -3333,11 +3104,11 @@ proxy-groups:
       - "gitio-ss_240"
       - "gitio-ss_241"
       - "gitio-ss_242"
-      - "gitio-trojan_273"
+      - "gitio-trojan_259"
+      - "gitio-trojan_264"
       - "gitio-vmess_274"
       - "gitio-vmess_275"
       - "gitio-vmess_277"
-      - "gitio-trojan_281"
       - "gitio-trojan_295"
       - "gitio-ss_298"
       - "gitio-vmess_301"
@@ -3362,11 +3133,6 @@ proxy-groups:
       - "gitio-ss_343"
       - "gitio-ss_345"
       - "gitio-ss_353"
-      - "jsdelivr-chengaopa-ss_199"
-      - "jsdelivr-chengaopa-ss_217"
-      - "jsdelivr-chengaopa-ss_218"
-      - "jsdelivr-chengaopa-ss_219"
-      - "jsdelivr-chengaopa-trojan_240"
 
   - name: Fallback
     type: fallback
@@ -3521,8 +3287,10 @@ proxy-groups:
       - "anaer.github.io-vless_4"
       - "anaer.github.io-vless_5"
       - "anaer.github.io-vless_6"
-      - "github-peasoft-trojan_16"
-      - "github-peasoft-trojan_17"
+      - "github-peasoft-trojan_2"
+      - "github-peasoft-trojan_4"
+      - "github-peasoft-trojan_6"
+      - "github-peasoft-vmess_11"
       - "github-learnhard-c-vmess_5"
       - "github-learnhard-c-vmess_6"
       - "github-learnhard-c-vmess_7"
@@ -3554,25 +3322,6 @@ proxy-groups:
       - "xrayvip.com-vmess_38"
       - "xrayvip.com-vmess_44"
       - "xrayvip.com-vmess_45"
-      - "jsdelivr-chengaopa-hysteria2_1"
-      - "jsdelivr-chengaopa-hysteria2_2"
-      - "jsdelivr-chengaopa-hysteria2_3"
-      - "jsdelivr-chengaopa-hysteria2_6"
-      - "jsdelivr-chengaopa-hysteria2_17"
-      - "jsdelivr-chengaopa-hysteria2_18"
-      - "jsdelivr-chengaopa-hysteria2_21"
-      - "jsdelivr-chengaopa-hysteria2_23"
-      - "jsdelivr-chengaopa-hysteria2_31"
-      - "jsdelivr-chengaopa-hysteria2_37"
-      - "jsdelivr-chengaopa-vless_53"
-      - "jsdelivr-chengaopa-vless_58"
-      - "jsdelivr-chengaopa-trojan_78"
-      - "jsdelivr-chengaopa-vless_88"
-      - "jsdelivr-chengaopa-vless_89"
-      - "jsdelivr-chengaopa-vless_90"
-      - "jsdelivr-chengaopa-vless_91"
-      - "jsdelivr-chengaopa-vless_92"
-      - "jsdelivr-chengaopa-trojan_93"
       - "gitio-vmess_1"
       - "gitio-vmess_2"
       - "gitio-vmess_3"
@@ -3667,11 +3416,11 @@ proxy-groups:
       - "gitio-ss_240"
       - "gitio-ss_241"
       - "gitio-ss_242"
-      - "gitio-trojan_273"
+      - "gitio-trojan_259"
+      - "gitio-trojan_264"
       - "gitio-vmess_274"
       - "gitio-vmess_275"
       - "gitio-vmess_277"
-      - "gitio-trojan_281"
       - "gitio-trojan_295"
       - "gitio-ss_298"
       - "gitio-vmess_301"
@@ -3696,11 +3445,6 @@ proxy-groups:
       - "gitio-ss_343"
       - "gitio-ss_345"
       - "gitio-ss_353"
-      - "jsdelivr-chengaopa-ss_199"
-      - "jsdelivr-chengaopa-ss_217"
-      - "jsdelivr-chengaopa-ss_218"
-      - "jsdelivr-chengaopa-ss_219"
-      - "jsdelivr-chengaopa-trojan_240"
 
 rules:
   - GEOIP,CN,DIRECT

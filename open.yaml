@@ -1,21 +1,24 @@
 proxies:
-  - name: "github-ermaozi-ss_109"
+  - name: "github-ermaozi-vless_47"
+    type: "vless"
+    server: "104.26.13.31"
+    port: 8080
+    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+
+  - name: "jsdelivr-chengaopa-ss_276"
     type: "ss"
-    server: "82.153.62.72"
+    server: "82.153.62.54"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "github-go4sharing-ss_63"
-    type: "ss"
-    server: "82.153.62.136"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-ermaozi-vmess_95"
+  - name: "xrayvip_com-vmess_213"
     type: "vmess"
-    server: "82.152.192.249"
+    server: "82.153.233.17"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -30,23 +33,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "github-go4sharing-ss_12_1"
-    type: "ss"
-    server: "158.173.140.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-ermaozi-ss_102"
-    type: "ss"
-    server: "82.153.62.117"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-go4sharing-vmess_26"
+  - name: "xrayvip_com-vmess_42"
     type: "vmess"
-    server: "82.153.62.105"
+    server: "173.232.182.168"
     port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -54,19 +43,19 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "anaer_github_io-vless_2_1"
-    type: "vless"
-    server: "104.26.14.111"
-    port: 443
-    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/fp=chrome"
-
-  - name: "github-ermaozi-vmess_136"
+  - name: "xrayvip_com-vmess_222"
     type: "vmess"
-    server: "151.247.88.26"
+    server: "76.9.109.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "gitio-vmess_341"
+    type: "vmess"
+    server: "82.153.62.53"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -74,24 +63,136 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "jsdelivr-chengaopa-vmess_281"
+  - name: "gitio-vmess_298"
     type: "vmess"
-    server: "188.191.111.48"
-    port: 1270
+    server: "82.153.62.178"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     network: "tcp"
 
-  - name: "github-go4sharing-ss_14"
+  - name: "github-go4sharing-ss_56"
     type: "ss"
-    server: "82.153.62.36"
+    server: "82.153.62.154"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
 
-  - name: "github-ermaozi-vmess_147"
+  - name: "github-go4sharing-ss_15"
+    type: "ss"
+    server: "82.153.62.108"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "gitio-vmess_270"
+    type: "vmess"
+    server: "82.153.233.33"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "github-go4sharing-ss_62"
+    type: "ss"
+    server: "82.153.62.117"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "xrayvip_com-vmess_271"
+    type: "vmess"
+    server: "188.114.99.137"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "ws"
+
+  - name: "xrayvip_com-vmess_274"
+    type: "vmess"
+    server: "172.67.190.164"
+    port: 443
+    uuid: "6a89a215-22bf-4bd7-9642-b95b2e09583a"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "ws"
+
+  - name: "github-go4sharing-ss_19_1"
+    type: "ss"
+    server: "82.153.62.190"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "github-go4sharing-ss_20"
+    type: "ss"
+    server: "82.153.62.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "github-mfuu-vmess_3"
+    type: "vmess"
+    server: "t1.620720.xyz"
+    port: 8443
+    uuid: "516d8a7a-3f0b-41d3-bad0-246116381516"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "ws"
+
+  - name: "github-go4sharing-vmess_22"
+    type: "vmess"
+    server: "82.153.62.187"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "xrayvip_com-vmess_172"
+    type: "vmess"
+    server: "82.153.62.133"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "github-go4sharing-ss_61"
+    type: "ss"
+    server: "82.153.62.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "github-ermaozi-vmess_94"
+    type: "vmess"
+    server: "158.173.140.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "github-go4sharing-ss_18_1"
+    type: "ss"
+    server: "82.153.62.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "gitio-vmess_302"
     type: "vmess"
     server: "173.232.182.159"
     port: 11371
@@ -101,141 +202,9 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "github-go4sharing-vmess_8_1"
-    type: "vmess"
-    server: "188.191.111.6"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-go4sharing-ss_6"
+  - name: "github-go4sharing-ss_5"
     type: "ss"
-    server: "188.191.111.19"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-ermaozi-ss_107"
-    type: "ss"
-    server: "82.153.62.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-go4sharing-vmess_27"
-    type: "vmess"
-    server: "82.153.62.33"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "gitio-vmess_330"
-    type: "vmess"
-    server: "173.232.182.179"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-ermaozi-vless_48"
-    type: "vless"
-    server: "104.26.13.31"
-    port: 8080
-    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-
-  - name: "github-go4sharing-vmess_10"
-    type: "vmess"
-    server: "188.191.111.18"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-ermaozi-vmess_89"
-    type: "vmess"
-    server: "82.110.60.42"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-go4sharing-ss_45"
-    type: "ss"
-    server: "82.153.62.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "gitio-vmess_279"
-    type: "vmess"
-    server: "82.153.233.51"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-go4sharing-ss_20"
-    type: "ss"
-    server: "82.153.62.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-go4sharing-vmess_28"
-    type: "vmess"
-    server: "82.153.62.24"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-go4sharing-ss_13"
-    type: "ss"
-    server: "82.153.62.63"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-ermaozi-vmess_141"
-    type: "vmess"
-    server: "173.232.182.116"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    network: "tcp"
-
-  - name: "github-go4sharing-ss_15"
-    type: "ss"
-    server: "82.153.62.108"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-
-  - name: "github-go4sharing-ss_56"
-    type: "ss"
-    server: "82.153.62.154"
+    server: "188.191.111.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -250,10 +219,44 @@ proxies:
     tls: true
     network: "tcp"
 
-  - name: "github-go4sharing-vmess_34"
+  - name: "jsdelivr-chengaopa-vmess_289"
     type: "vmess"
-    server: "158.173.140.208"
-    port: 1270
+    server: "82.153.233.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "github-go4sharing-ss_45"
+    type: "ss"
+    server: "82.153.62.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "jsdelivr-chengaopa-vmess_296"
+    type: "vmess"
+    server: "173.232.182.141"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    network: "tcp"
+
+  - name: "github-go4sharing-ss_104"
+    type: "ss"
+    server: "151.247.88.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+
+  - name: "github-go4sharing-vmess_77"
+    type: "vmess"
+    server: "173.232.182.87"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -265,108 +268,108 @@ proxy-groups:
   - name: Proxy
     type: select
     proxies:
-      - "github-ermaozi-ss_109"
-      - "github-go4sharing-ss_63"
-      - "github-ermaozi-vmess_95"
+      - "github-ermaozi-vless_47"
+      - "jsdelivr-chengaopa-ss_276"
+      - "xrayvip_com-vmess_213"
       - "github-go4sharing-ss_141"
-      - "github-go4sharing-ss_12_1"
-      - "github-ermaozi-ss_102"
-      - "github-go4sharing-vmess_26"
-      - "anaer_github_io-vless_2_1"
-      - "github-ermaozi-vmess_136"
-      - "jsdelivr-chengaopa-vmess_281"
-      - "github-go4sharing-ss_14"
-      - "github-ermaozi-vmess_147"
-      - "github-go4sharing-vmess_8_1"
-      - "github-go4sharing-ss_6"
-      - "github-ermaozi-ss_107"
-      - "github-go4sharing-vmess_27"
-      - "gitio-vmess_330"
-      - "github-ermaozi-vless_48"
-      - "github-go4sharing-vmess_10"
-      - "github-ermaozi-vmess_89"
-      - "github-go4sharing-ss_45"
-      - "gitio-vmess_279"
-      - "github-go4sharing-ss_20"
-      - "github-go4sharing-vmess_28"
-      - "github-go4sharing-ss_13"
-      - "github-ermaozi-vmess_141"
-      - "github-go4sharing-ss_15"
+      - "xrayvip_com-vmess_42"
+      - "xrayvip_com-vmess_222"
+      - "gitio-vmess_341"
+      - "gitio-vmess_298"
       - "github-go4sharing-ss_56"
+      - "github-go4sharing-ss_15"
+      - "gitio-vmess_270"
+      - "github-go4sharing-ss_62"
+      - "xrayvip_com-vmess_271"
+      - "xrayvip_com-vmess_274"
+      - "github-go4sharing-ss_19_1"
+      - "github-go4sharing-ss_20"
+      - "github-mfuu-vmess_3"
+      - "github-go4sharing-vmess_22"
+      - "xrayvip_com-vmess_172"
+      - "github-go4sharing-ss_61"
+      - "github-ermaozi-vmess_94"
+      - "github-go4sharing-ss_18_1"
+      - "gitio-vmess_302"
+      - "github-go4sharing-ss_5"
       - "github-go4sharing-vmess_29"
-      - "github-go4sharing-vmess_34"
+      - "jsdelivr-chengaopa-vmess_289"
+      - "github-go4sharing-ss_45"
+      - "jsdelivr-chengaopa-vmess_296"
+      - "github-go4sharing-ss_104"
+      - "github-go4sharing-vmess_77"
 
   - name: Auto
     type: url-test
     url: http://www.gstatic.com/generate_204
     interval: 600
     proxies:
-      - "github-ermaozi-ss_109"
-      - "github-go4sharing-ss_63"
-      - "github-ermaozi-vmess_95"
+      - "github-ermaozi-vless_47"
+      - "jsdelivr-chengaopa-ss_276"
+      - "xrayvip_com-vmess_213"
       - "github-go4sharing-ss_141"
-      - "github-go4sharing-ss_12_1"
-      - "github-ermaozi-ss_102"
-      - "github-go4sharing-vmess_26"
-      - "anaer_github_io-vless_2_1"
-      - "github-ermaozi-vmess_136"
-      - "jsdelivr-chengaopa-vmess_281"
-      - "github-go4sharing-ss_14"
-      - "github-ermaozi-vmess_147"
-      - "github-go4sharing-vmess_8_1"
-      - "github-go4sharing-ss_6"
-      - "github-ermaozi-ss_107"
-      - "github-go4sharing-vmess_27"
-      - "gitio-vmess_330"
-      - "github-ermaozi-vless_48"
-      - "github-go4sharing-vmess_10"
-      - "github-ermaozi-vmess_89"
-      - "github-go4sharing-ss_45"
-      - "gitio-vmess_279"
-      - "github-go4sharing-ss_20"
-      - "github-go4sharing-vmess_28"
-      - "github-go4sharing-ss_13"
-      - "github-ermaozi-vmess_141"
-      - "github-go4sharing-ss_15"
+      - "xrayvip_com-vmess_42"
+      - "xrayvip_com-vmess_222"
+      - "gitio-vmess_341"
+      - "gitio-vmess_298"
       - "github-go4sharing-ss_56"
+      - "github-go4sharing-ss_15"
+      - "gitio-vmess_270"
+      - "github-go4sharing-ss_62"
+      - "xrayvip_com-vmess_271"
+      - "xrayvip_com-vmess_274"
+      - "github-go4sharing-ss_19_1"
+      - "github-go4sharing-ss_20"
+      - "github-mfuu-vmess_3"
+      - "github-go4sharing-vmess_22"
+      - "xrayvip_com-vmess_172"
+      - "github-go4sharing-ss_61"
+      - "github-ermaozi-vmess_94"
+      - "github-go4sharing-ss_18_1"
+      - "gitio-vmess_302"
+      - "github-go4sharing-ss_5"
       - "github-go4sharing-vmess_29"
-      - "github-go4sharing-vmess_34"
+      - "jsdelivr-chengaopa-vmess_289"
+      - "github-go4sharing-ss_45"
+      - "jsdelivr-chengaopa-vmess_296"
+      - "github-go4sharing-ss_104"
+      - "github-go4sharing-vmess_77"
 
   - name: Fallback
     type: fallback
     url: http://www.gstatic.com/generate_204
     interval: 600
     proxies:
-      - "github-ermaozi-ss_109"
-      - "github-go4sharing-ss_63"
-      - "github-ermaozi-vmess_95"
+      - "github-ermaozi-vless_47"
+      - "jsdelivr-chengaopa-ss_276"
+      - "xrayvip_com-vmess_213"
       - "github-go4sharing-ss_141"
-      - "github-go4sharing-ss_12_1"
-      - "github-ermaozi-ss_102"
-      - "github-go4sharing-vmess_26"
-      - "anaer_github_io-vless_2_1"
-      - "github-ermaozi-vmess_136"
-      - "jsdelivr-chengaopa-vmess_281"
-      - "github-go4sharing-ss_14"
-      - "github-ermaozi-vmess_147"
-      - "github-go4sharing-vmess_8_1"
-      - "github-go4sharing-ss_6"
-      - "github-ermaozi-ss_107"
-      - "github-go4sharing-vmess_27"
-      - "gitio-vmess_330"
-      - "github-ermaozi-vless_48"
-      - "github-go4sharing-vmess_10"
-      - "github-ermaozi-vmess_89"
-      - "github-go4sharing-ss_45"
-      - "gitio-vmess_279"
-      - "github-go4sharing-ss_20"
-      - "github-go4sharing-vmess_28"
-      - "github-go4sharing-ss_13"
-      - "github-ermaozi-vmess_141"
-      - "github-go4sharing-ss_15"
+      - "xrayvip_com-vmess_42"
+      - "xrayvip_com-vmess_222"
+      - "gitio-vmess_341"
+      - "gitio-vmess_298"
       - "github-go4sharing-ss_56"
+      - "github-go4sharing-ss_15"
+      - "gitio-vmess_270"
+      - "github-go4sharing-ss_62"
+      - "xrayvip_com-vmess_271"
+      - "xrayvip_com-vmess_274"
+      - "github-go4sharing-ss_19_1"
+      - "github-go4sharing-ss_20"
+      - "github-mfuu-vmess_3"
+      - "github-go4sharing-vmess_22"
+      - "xrayvip_com-vmess_172"
+      - "github-go4sharing-ss_61"
+      - "github-ermaozi-vmess_94"
+      - "github-go4sharing-ss_18_1"
+      - "gitio-vmess_302"
+      - "github-go4sharing-ss_5"
       - "github-go4sharing-vmess_29"
-      - "github-go4sharing-vmess_34"
+      - "jsdelivr-chengaopa-vmess_289"
+      - "github-go4sharing-ss_45"
+      - "jsdelivr-chengaopa-vmess_296"
+      - "github-go4sharing-ss_104"
+      - "github-go4sharing-vmess_77"
 
 rules:
   - GEOIP,CN,DIRECT
